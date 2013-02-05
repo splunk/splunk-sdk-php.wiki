@@ -37,6 +37,11 @@ these steps are only meant to be taken by the SDK maintainers.
 * Delete the release branch:
     * `git push origin :release/0.8`
     * `git branch -d release/0.8`
+* Sanity check that released version works:
+    * In a clean VM, pull the latest SDK from master.
+    * Run these existing UI examples:
+        * List Saved Searches
+        * List Jobs
 * Verify with Docs team that:
     * Dev Portal updates are ready to be pushed.
     * The API Reference (docs.splunk.com/Documentation/SDK) is ready to be published.
