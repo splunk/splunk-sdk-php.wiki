@@ -23,9 +23,9 @@ these steps are only meant to be taken by the SDK maintainers.
     * `git pull`
     * `git checkout -b release/0.8`
 * <strike>Update the version number:</strike>
-    * *No version number for PHP SDK*
+    * *No version number currently exists in PHP SDK source code.*
 * <strike>Make sure the version number change didn't break anything:</strike>
-    * *No version number for PHP SDK*
+    * *No version number currently exists in PHP SDK source code.*
 * Merge to `master` locally. Ensure the commit message is "Release 0.8".
     * `git checkout master`
     * `git merge --no-ff -m "Release 0.8" release/0.8`
