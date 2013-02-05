@@ -18,25 +18,25 @@ these steps are only meant to be taken by the SDK maintainers.
 
 ### Release Steps
 
-* Create release branch off of develop (`release/1.0`).
+* Create release branch off of develop (`release/0.8`).
     * `git checkout develop`
     * `git pull`
-    * `git checkout -b release/1.0`
+    * `git checkout -b release/0.8`
 * <strike>Update the version number:</strike>
     * *No version number for PHP SDK*
 * <strike>Make sure the version number change didn't break anything:</strike>
     * *No version number for PHP SDK*
-* Merge to `master` locally. Ensure the commit message is "Release 1.0".
+* Merge to `master` locally. Ensure the commit message is "Release 0.8".
     * `git checkout master`
-    * `git merge --no-ff -m "Release 1.0" release/1.0`
-* Tag the above commit as `1.0`.
-    * `git tag 1.0`
-* Push the `master` and the `1.0` tag to GitHub.
+    * `git merge --no-ff -m "Release 0.8" release/0.8`
+* Tag the above commit as `0.8`.
+    * `git tag 0.8`
+* Push the `master` and the `0.8` tag to GitHub.
     * `git push origin master`
     * `git push --tags`
 * Delete the release branch:
-    * `git push origin :release/1.0`
-    * `git branch -d release/1.0`
+    * `git push origin :release/0.8`
+    * `git branch -d release/0.8`
 * Verify with Docs team that:
     * Dev Portal updates are ready to be pushed.
     * The API Reference (docs.splunk.com/Documentation/SDK) is ready to be published.
