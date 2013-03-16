@@ -29,6 +29,7 @@ these steps are only meant to be taken by the SDK maintainers.
 * Merge to `master` locally. Ensure the commit message is "Release 0.8".
     * `git checkout master`
     * `git merge --no-ff -m "Release 0.8" release/0.8`
+    * `git commit`
 * Tag the above commit as `0.8`.
     * `git tag 0.8`
 * Push the `master` and the `0.8` tag to GitHub.
