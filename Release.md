@@ -18,26 +18,26 @@ these steps are only meant to be taken by the SDK maintainers.
 
 ### Release Steps
 
-* Create release branch off of develop (`release/1.0`).
+* Create release branch off of develop (`release/1.0.1`).
     * `git checkout develop`
     * `git pull`
-    * `git checkout -b release/1.0`
+    * `git checkout -b release/1.0.1`
 * <strike>Update the version number:</strike>
     * *No version number currently exists in PHP SDK source code.*
 * <strike>Make sure the version number change didn't break anything:</strike>
     * *No version number currently exists in PHP SDK source code.*
-* Merge to `master` locally. Ensure the commit message is "Release 1.0".
+* Merge to `master` locally. Ensure the commit message is "Release 1.0.1".
     * `git checkout master`
-    * `git merge --no-ff -m "Release 1.0" release/1.0`
+    * `git merge --no-ff -m "Release 1.0.1" release/1.0.1`
     * `git commit`
-* Tag the above commit as `1.0`.
-    * `git tag 1.0`
-* Push the `master` and the `1.0` tag to GitHub.
+* Tag the above commit as `1.0.1`.
+    * `git tag 1.0.1`
+* Push the `master` and the `1.0.1` tag to GitHub.
     * `git push origin master`
     * `git push --tags`
 * Delete the release branch:
-    * `git push origin :release/1.0`
-    * `git branch -d release/1.0`
+    * `git push origin :release/1.0.1`
+    * `git branch -d release/1.0.1`
 * Sanity check that released version works:
     * In a clean VM, pull the latest SDK from master.
     * Run these existing UI examples:
