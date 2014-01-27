@@ -36,7 +36,7 @@ these steps are only meant to be taken by the SDK maintainers.
     * `git push origin master`
     * `git push --tags`
 * Delete the release branch:
-    * `git push origin :release/1.0.1`
+    * `git push origin release/1.0.1`
     * `git branch -d release/1.0.1`
 * Sanity check that released version works:
     * In a clean VM, pull the latest SDK from master.
